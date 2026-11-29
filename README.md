@@ -81,7 +81,7 @@ Resolução e documentação de desafios práticos.
 Gestão de riscos e conformidade em segurança da informação.
 
 - Gestão de ativos e riscos.
-- Análise de vulnerabilidades e CVSS.
+- Análise de vulnerabilidades.
 - Políticas e procedimentos de segurança.
 - ISO 27001, NIST CSF e LGPD.
 - Indicadores MTTD e MTTR.
