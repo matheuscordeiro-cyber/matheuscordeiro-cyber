@@ -223,7 +223,7 @@ Todas as atividades ofensivas serão realizadas exclusivamente em ambientes pró
 
 ## 🔭 Atualmente
 
-- Desenvolvendo um portfólio técnico com oito projetos de Cibersegurança.
+- Desenvolvendo um portfólio técnico com 5 projetos de Cibersegurança.
 - Aprofundando os fundamentos de operações SOC e Blue Team.
 - Praticando análise de tráfego, eventos e logs.
 - Construindo laboratórios de monitoramento e defesa.
