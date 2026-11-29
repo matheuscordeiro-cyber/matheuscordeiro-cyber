@@ -33,99 +33,77 @@ Acredito que segurança vai além das ferramentas
 - 🧪 Prática: laboratórios controlados, simulações e documentação técnica
 - 📚 Atualmente: desenvolvendo um portfólio prático de Cibersegurança com 5 projetos principais.
 
+
 ## 🗂️ Portfólio de Cibersegurança
 
-Meu portfólio está organizado em **5 repositórios principais**, cobrindo diferentes domínios da segurança da informação.
+Meu portfólio está organizado em **5 repositórios principais**, abrangendo diferentes áreas da segurança da informação.
 
-### 🛡️ 01. Laboratório de SOC (Detecção e Resposta)
+### 🛡️ 01. SOC — Detecção e Resposta
+[**homelab-network-defense**](https://github.com/matheuscordeiro-cyber/homelab-network-defense)
 
-[![Repository](https://img.shields.io/badge/GitHub-homelab--network--defense-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/homelab-network-defense)
- 
-Ambiente isolado e segmentado para simular ataques e validar a capacidade de detecção.
- 
-### Ferramentas
- 
-| Camada | Ferramenta | Função |
-|---|---|---|
-| Infraestrutura | **VMware** | Virtualização, VLANs, DMZ e segmentação de rede |
-| Perímetro | **pfSense** | Firewall, ACLs e controle de tráfego |
-| Rede | **Suricata** | IDS/IPS e detecção de ameaças |
-| SIEM | **Wazuh** | Coleta de logs, correlação e monitoramento |
-| SIEM (mercado) | **Splunk Free / Microsoft Sentinel** | Ingestão de logs, consultas (SPL/KQL), dashboards e alertas |
-| Endpoint | **Sysmon** | Telemetria detalhada de endpoints Windows |
-| EDR | **Wazuh Active Response / Microsoft Defender for Endpoint (trial)** | Detecção e resposta em endpoints |
-| Threat Intel / IR | **MISP + TheHive** | Compartilhamento de IOCs e gestão de incidentes |
-| DFIR | **Velociraptor** | Coleta forense e threat hunting |
-| Análise de tráfego | **Wireshark / tcpdump** | Inspeção de pacotes e investigação de rede |
-| Engenharia de detecção | **Sigma** | Criação e versionamento de regras de detecção |
-| Validação | **Purple Team** | Simulação ofensiva integrada à melhoria defensiva |
- 
-### 🏢 Active Directory e Windows corporativo
- 
-- **Domínio AD no laboratório:** Domain Controller, estações Windows ingressadas no domínio, usuários, grupos e GPOs.
-- **Ataques simulados:** password spraying, Kerberoasting, pass-the-hash e enumeração de domínio (BloodHound).
-- **Detecção:** eventos do Windows (4624, 4625, 4768, 4769, 4672), telemetria Sysmon e regras Sigma/Wazuh/Splunk para cada técnica.
-- **Documentação:** relatório de incidente por ataque, com evidências, linha do tempo e resposta.
-### 📧 Análise de phishing e incidentes de e-mail
- 
-- Análise de cabeçalhos (SPF, DKIM, DMARC), URLs e anexos suspeitos em sandbox.
-- Extração de IOCs, registro do caso no TheHive e compartilhamento no MISP.
-- Playbook de resposta: triagem, contenção, erradicação e comunicação ao usuário.
-### 🗺️ Mapeamento MITRE ATT&CK
- 
-- Cada detecção e cada ataque simulado mapeado para táticas e técnicas do framework (ex.: T1110, T1558.003, T1550.002).
-- Matriz de cobertura no **ATT&CK Navigator** mostrando o que o laboratório detecta e as lacunas restantes.
-### 🌐 02. Programação e Automação Defensiva (SOAR & Baixo Nível)
+Laboratório de segurança para simulação de ataques, monitoramento e resposta a incidentes.
 
-[![Repository](https://img.shields.io/badge/GitHub-cybersec--automation--dev-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/cybersec-automation-dev)
+- **Infraestrutura:** VMware, pfSense e VLANs.
+- **SIEM:** Wazuh, Splunk e Microsoft Sentinel.
+- **IDS/IPS:** Suricata.
+- **Endpoint:** Sysmon e Microsoft Defender.
+- **Threat Intelligence:** MISP e TheHive.
+- **Análise:** Wireshark, Velociraptor e Sigma.
+- **Projetos:** Active Directory, phishing, Purple Team e MITRE ATT&CK.
 
-- **Enriquecimento de IOCs:** scripts em Python que consultam APIs de reputação (AbuseIPDB para IPs e VirusTotal para hashes SHA-256), reduzindo o tempo de triagem.
-- **Resposta automatizada (SOAR):** playbooks que executam contenção lógica (bloqueio de IPs maliciosos) e geram relatórios estruturados em JSON.
-- **Automação de triagem de phishing:** script que extrai cabeçalhos, URLs e hashes de anexos de e-mails (`.eml`), enriquece os IOCs e gera um relatório com veredito.
-- **Parsing e análise de logs:** ferramentas em Python/Bash que processam logs brutos (`auth.log`, logs web, eventos Windows exportados), detectando anomalias e extraindo métricas.
-- **Monitoramento de baixo nível (C / Rust):** ferramentas para inspeção de processos ativos, verificação de integridade de binários e captura de cabeçalhos de rede.
-- **Mapeamento ATT&CK:** cada script indica quais técnicas ajuda a detectar ou responder.
+### 💻 02. Programação e Automação
+[**cybersec-automation-dev**](https://github.com/matheuscordeiro-cyber/cybersec-automation-dev)
 
-### 💻 03. CTF
+Desenvolvimento de ferramentas e automações para segurança defensiva.
 
-[![Repository](https://img.shields.io/badge/GitHub-CTF--LAB--Solutions-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/CTF-LAB-Solutions)
+- Python, Bash, C e Rust.
+- Análise e processamento de logs.
+- Enriquecimento de IOCs (VirusTotal e AbuseIPDB).
+- Automação SOAR e resposta a incidentes.
+- Análise automatizada de phishing.
+- Monitoramento e integridade de sistemas.
 
-Cada desafio (Web, Linux, Windows/AD, PrivEsc) é documentado em cinco etapas:
- 
-1. **Análise da exploração:** passo a passo técnico da vulnerabilidade em ambiente controlado.
-2. **Forense e timeline:** rastros em logs e capturas `.pcap`, reconstruindo o ataque do reconhecimento à persistência.
-3. **Mapeamento MITRE ATT&CK:** técnicas usadas em cada fase do ataque, com identificadores (ex.: T1190, T1068, T1053).
-4. **Remediação e hardening:** correção prática por ajuste de código ou configuração.
-5. **Detecção:** regras **Sigma** (logs) e **YARA** (arquivos) para identificar o mesmo ataque no futuro.
+### 🔍 03. CTF — Segurança Ofensiva
+[**CTF-LAB-Solutions**](https://github.com/matheuscordeiro-cyber/CTF-LAB-Solutions)
 
-### ⚙️ 04. Governança, Risco e Compliance (GRC)
+Resolução e documentação de desafios práticos.
 
-[![Repository](https://img.shields.io/badge/GitHub-Compliance--SEC--Corporation-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/Compliance-SEC-Corporation)
+- Exploração de vulnerabilidades Web.
+- Linux, Windows e Active Directory.
+- Privilege Escalation.
+- Análise forense e investigação.
+- MITRE ATT&CK, Sigma e YARA.
+- Correção de vulnerabilidades e hardening.
 
-- **Gestão de riscos:** inventário de ativos críticos, matriz de riscos (inerente e residual) e planos de tratamento.
-- **Gestão de vulnerabilidades:** varreduras com OpenVAS/Nessus nos ativos do laboratório, priorização por severidade (CVSS) e criticidade do ativo, plano de correção com prazos e reteste para validar a correção.
-- **Políticas e procedimentos:** Política de Segurança da Informação (PSI), Controle de Acesso e Plano de Resposta a Incidentes.
-- **Conformidade e comunicação:** mapeamento entre os controles técnicos do laboratório e os requisitos de normas (ex.: ISO 27001, NIST CSF, LGPD), além de matriz de escalonamento e comunicação de incidentes.
-- **Métricas de segurança:** indicadores como MTTD, MTTR, quantidade de vulnerabilidades por severidade e cobertura de detecção ATT&CK.
+### ⚙️ 04. Governança, Risco e Compliance
+[**Compliance-SEC-Corporation**](https://github.com/matheuscordeiro-cyber/Compliance-SEC-Corporation)
 
+Gestão de riscos e conformidade em segurança da informação.
 
-### 🤖 05. Arquitetura de Defesa em Profundidade (Defense in Depth)
+- Gestão de ativos e riscos.
+- Análise de vulnerabilidades e CVSS.
+- Políticas e procedimentos de segurança.
+- ISO 27001, NIST CSF e LGPD.
+- Indicadores MTTD e MTTR.
+- Gestão e resposta a incidentes.
 
-[![Repository](https://img.shields.io/badge/GitHub-Defense--in--Depth--Priority-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/Defense-in-Depth-Priority)
+### 🏢 05. Defense in Depth
+[**Defense-in-Depth-Priority**](https://github.com/matheuscordeiro-cyber/Defense-in-Depth-Priority)
 
-| Camada | Controles |
-|---|---|
-| **Perímetro e segmentação** | Firewall *default deny*, VLANs isoladas, microsegmentação (bloqueio de movimento lateral leste-oeste) e VPN para acesso remoto |
-| **Borda e tráfego** | Suricata (IDS/IPS) e WAF (Nginx + ModSecurity com OWASP CRS) protegendo aplicações na DMZ |
-| **Hardening e identidade** | CIS Benchmarks (Linux/Windows), gestão de patches, MFA em acessos críticos e hardening de Active Directory (GPOs, modelo de camadas administrativas, política de senhas, LAPS) |
-| **Endpoint** | Sysmon, EDR e controle de execução (AppLocker/WDAC) |
-| **Criptografia e resiliência** | DNSSEC, HTTPS/TLS, criptografia de disco e backup 3-2-1 com restauração testada |
- 
-### ☁️ Segurança em nuvem (Azure ou AWS)
- 
-- **Identidade e acesso:** IAM com privilégio mínimo, MFA e revisão de permissões.
-- **Logs e monitoramento:** ingestão de logs de nuvem (Azure Activity/Entra ID ou CloudTrail) no SIEM, com detecções para login suspeito, criação de chaves e mudanças de permissão.
-- **Postura:** revisão de configurações expostas (storage público, security groups abertos) com checklist baseado em CIS Benchmarks.
+Arquitetura de segurança baseada em múltiplas camadas de proteção.
+
+- Firewall, VLANs e microsegmentação.
+- IDS/IPS e WAF.
+- Hardening Linux e Windows.
+- Active Directory e MFA.
+- EDR e proteção de endpoints.
+- Criptografia e backup 3-2-1.
+- Segurança em nuvem (AWS/Azure).
+- IAM, monitoramento e controle de acesso.
+
+---
+
+**Objetivo:** demonstrar conhecimentos práticos em infraestrutura, SOC, segurança ofensiva e defensiva, automação, governança e arquitetura de segurança.
 
 
 ---
@@ -223,7 +201,7 @@ Todas as atividades ofensivas serão realizadas exclusivamente em ambientes pró
 
 ## 🔭 Atualmente
 
-- Desenvolvendo um portfólio técnico com 5 projetos de Cibersegurança.
+- Desenvolvendo um portfólio técnico com cinco projetos de Cibersegurança.
 - Aprofundando os fundamentos de operações SOC e Blue Team.
 - Praticando análise de tráfego, eventos e logs.
 - Construindo laboratórios de monitoramento e defesa.
