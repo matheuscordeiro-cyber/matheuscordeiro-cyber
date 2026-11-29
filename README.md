@@ -23,15 +23,15 @@
 
 Estou construindo minha experiência por meio de estudos, laboratórios práticos e projetos documentados.
 
-Meu objetivo é desenvolver as competências necessárias para atuar como **Analista SOC N1**, contribuindo para o monitoramento de ambientes, identificação de atividades suspeitas, análise de alertas e resposta inicial a incidentes.
+Meu objetivo é desenvolver as competências necessárias para atuar em cibersegurança, contribuindo para o monitoramento de ambientes, identificação de atividades suspeitas, análise de alertas e resposta inicial a incidentes.
 
-Acredito que segurança vai além das ferramentas: envolve pessoas, processos, tecnologia, investigação e aprendizado contínuo.
+Acredito que segurança vai além das ferramentas
 
 - 🔵 Foco principal: Blue Team e SOC
 - 🛡️ Interesses: monitoramento, análise de logs, detecção de ameaças e hardening
 - 🌐 Fundamentos: redes, protocolos, sistemas operacionais e segurança de infraestrutura
 - 🧪 Prática: laboratórios controlados, simulações e documentação técnica
-- 📚 Atualmente: desenvolvendo um portfólio prático de Cibersegurança com 8 projetos principais.
+- 📚 Atualmente: desenvolvendo um portfólio prático de Cibersegurança com 5 projetos principais.
 
 ## 🗂️ Portfólio de Cibersegurança
 
@@ -41,55 +41,90 @@ Meu portfólio está organizado em **5 repositórios principais**, cobrindo dife
 
 [![Repository](https://img.shields.io/badge/GitHub-homelab--network--defense-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/homelab-network-defense)
 
-- VMware: virtualização, VLANs, DMZ e segmentação.
-- pfSense: firewall, ACLs e controle de tráfego.
-- Suricata: IDS/IPS e detecção de ameaças.
-- Wazuh: SIEM, coleta de logs e monitoramento.
-- Sysmon: telemetria de endpoints.
-- MISP e TheHive: Threat Intelligence e Incident Response.
-- Velociraptor: DFIR e coleta forense.
-- Wireshark e tcpdump: análise de tráfego.
-- Sigma: desenvolvimento de regras de detecção.
-- Purple Team: integração entre técnicas ofensivas e defensivas.
-
+ 
+Ambiente isolado e segmentado para simular ataques e validar a capacidade de detecção.
+ 
+### Ferramentas
+ 
+| Camada | Ferramenta | Função |
+|---|---|---|
+| Infraestrutura | **VMware** | Virtualização, VLANs, DMZ e segmentação de rede |
+| Perímetro | **pfSense** | Firewall, ACLs e controle de tráfego |
+| Rede | **Suricata** | IDS/IPS e detecção de ameaças |
+| SIEM | **Wazuh** | Coleta de logs, correlação e monitoramento |
+| SIEM (mercado) | **Splunk Free / Microsoft Sentinel** | Ingestão de logs, consultas (SPL/KQL), dashboards e alertas |
+| Endpoint | **Sysmon** | Telemetria detalhada de endpoints Windows |
+| EDR | **Wazuh Active Response / Microsoft Defender for Endpoint (trial)** | Detecção e resposta em endpoints |
+| Threat Intel / IR | **MISP + TheHive** | Compartilhamento de IOCs e gestão de incidentes |
+| DFIR | **Velociraptor** | Coleta forense e threat hunting |
+| Análise de tráfego | **Wireshark / tcpdump** | Inspeção de pacotes e investigação de rede |
+| Engenharia de detecção | **Sigma** | Criação e versionamento de regras de detecção |
+| Validação | **Purple Team** | Simulação ofensiva integrada à melhoria defensiva |
+ 
+### 🏢 Active Directory e Windows corporativo
+ 
+- **Domínio AD no laboratório:** Domain Controller, estações Windows ingressadas no domínio, usuários, grupos e GPOs.
+- **Ataques simulados:** password spraying, Kerberoasting, pass-the-hash e enumeração de domínio (BloodHound).
+- **Detecção:** eventos do Windows (4624, 4625, 4768, 4769, 4672), telemetria Sysmon e regras Sigma/Wazuh/Splunk para cada técnica.
+- **Documentação:** relatório de incidente por ataque, com evidências, linha do tempo e resposta.
+### 📧 Análise de phishing e incidentes de e-mail
+ 
+- Análise de cabeçalhos (SPF, DKIM, DMARC), URLs e anexos suspeitos em sandbox.
+- Extração de IOCs, registro do caso no TheHive e compartilhamento no MISP.
+- Playbook de resposta: triagem, contenção, erradicação e comunicação ao usuário.
+### 🗺️ Mapeamento MITRE ATT&CK
+ 
+- Cada detecção e cada ataque simulado mapeado para táticas e técnicas do framework (ex.: T1110, T1558.003, T1550.002).
+- Matriz de cobertura no **ATT&CK Navigator** mostrando o que o laboratório detecta e as lacunas restantes.
 ### 🌐 02. Programação e Automação Defensiva (SOAR & Baixo Nível)
 
 [![Repository](https://img.shields.io/badge/GitHub-network--packettracer--project-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/cybersec-automation-dev)
 
-Enriquecimento de IOCs (Python & APIs): Scripts automatizados para consultar reputação de IPs suspeitos (AbuseIPDB) e hashes SHA-256 de arquivos maliciosos (VirusTotal).
+- **Enriquecimento de IOCs:** scripts em Python que consultam APIs de reputação (AbuseIPDB para IPs e VirusTotal para hashes SHA-256), reduzindo o tempo de triagem.
+- **Resposta automatizada (SOAR):** playbooks que executam contenção lógica (bloqueio de IPs maliciosos) e geram relatórios estruturados em JSON.
+- **Automação de triagem de phishing:** script que extrai cabeçalhos, URLs e hashes de anexos de e-mails (`.eml`), enriquece os IOCs e gera um relatório com veredito.
+- **Parsing e análise de logs:** ferramentas em Python/Bash que processam logs brutos (`auth.log`, logs web, eventos Windows exportados), detectando anomalias e extraindo métricas.
+- **Monitoramento de baixo nível (C / Rust):** ferramentas para inspeção de processos ativos, verificação de integridade de binários e captura de cabeçalhos de rede.
+- **Mapeamento ATT&CK:** cada script indica quais técnicas ajuda a detectar ou responder.
 
-Resposta Automatizada (SOAR): Integração de scripts para bloqueio lógico de ameaças e geração de relatórios estruturados em JSON.
-
-Parser e Análise de Logs: Ferramentas em Python/Bash para leitura rápida de logs brutos (auth.log, logs web) e extração de anomalias e métricas.
-
-Monitoramento de Baixo Nível (C / Rust): Desenvolvimento de ferramentas para inspeção de processos ativos no sistema operacional, integridade de binários e captura básica de cabeçalhos de rede.
-
-### 💻 03. Engenharia Reversa de Ataques (CTFs Defensivos)
+### 💻 03. CTF
 
 [![Repository](https://img.shields.io/badge/GitHub-os--hardening--baselines-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/CTF-LAB-Solutions)
 
-Análise de Exploração: Passo a passo técnico de vulnerabilidades exploradas em laboratórios controlados (Web, Linux, PrivEsc).
-
-Forense e Timeline de Ataque: Identificação dos rastros deixados nos logs e capturas .pcap, montando a linha do tempo exata desde o reconhecimento até a persistência.
-
-Remediação e Hardening: Correção prática das falhas (ajustes de código ou configuração de sistema).
-
-Regras de Detecção: Criação de assinaturas Sigma (para logs) ou YARA (para arquivos) capazes de detectar o mesmo ataque no futuro.
+Cada desafio (Web, Linux, Windows/AD, PrivEsc) é documentado em cinco etapas:
+ 
+1. **Análise da exploração:** passo a passo técnico da vulnerabilidade em ambiente controlado.
+2. **Forense e timeline:** rastros em logs e capturas `.pcap`, reconstruindo o ataque do reconhecimento à persistência.
+3. **Mapeamento MITRE ATT&CK:** técnicas usadas em cada fase do ataque, com identificadores (ex.: T1190, T1068, T1053).
+4. **Remediação e hardening:** correção prática por ajuste de código ou configuração.
+5. **Detecção:** regras **Sigma** (logs) e **YARA** (arquivos) para identificar o mesmo ataque no futuro.
 
 ### ⚙️ 04. Governança, Risco e Compliance (GRC)
 
 [![Repository](https://img.shields.io/badge/GitHub-cybersec--tools--dev-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/Compliance-SEC-Corporation)
 
-Inventário de Ativos e Matriz de Riscos: Mapeamento de ativos críticos, cálculo de risco inerente e residual, e planos de tratamento.
+- **Gestão de riscos:** inventário de ativos críticos, matriz de riscos (inerente e residual) e planos de tratamento.
+- **Gestão de vulnerabilidades:** varreduras com OpenVAS/Nessus nos ativos do laboratório, priorização por severidade (CVSS) e criticidade do ativo, plano de correção com prazos e reteste para validar a correção.
+- **Políticas e procedimentos:** Política de Segurança da Informação (PSI), Controle de Acesso e Plano de Resposta a Incidentes.
+- **Conformidade e comunicação:** mapeamento entre os controles técnicos do laboratório e os requisitos de normas (ex.: ISO 27001, NIST CSF, LGPD), além de matriz de escalonamento e comunicação de incidentes.
+- **Métricas de segurança:** indicadores como MTTD, MTTR, quantidade de vulnerabilidades por severidade e cobertura de detecção ATT&CK.
 
-Políticas e Procedimentos: Redação de Política de Segurança da Informação (PSI), Controle de Acesso e Plano de Resposta a Incidentes.
-
-Mapeamento de Controles e Comunicação: Conexão direta entre os controles técnicos dos laboratórios e os requisitos das normas, além de matriz de escalonamento e comunicação de incidentes.
 
 ### 🤖 05. Arquitetura de Defesa em Profundidade (Defense in Depth)
 [![Repository](https://img.shields.io/badge/GitHub-ai--cybersec--lab-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/Defense-in-Depth-Priority)
-
-Perímetro e Segmentação de Rede: Firewall Default Deny, VLANs isoladas, microsegmentação (bloqueio de tráfego lateral Leste-Oeste) e acesso remoto seguro via VPN.Proteção de Borda e Tráfego: Suricata (IDS/IPS) ativo e WAF (Nginx com ModSecurity / OWASP CRS) protegendo aplicações web na DMZ.Hardening e Identidade: Aplicação de CIS Benchmarks em Linux/Windows, gestão rigorosa de patches e MFA (Autenticação Multifator) nos acessos críticos.Criptografia e Resiliência: Proteção de protocolos com DNSSEC e HTTPS/TLS, criptografia de disco e rotina testada de Backup 3-2-1.
+| Camada | Controles |
+|---|---|
+| **Perímetro e segmentação** | Firewall *default deny*, VLANs isoladas, microsegmentação (bloqueio de movimento lateral leste-oeste) e VPN para acesso remoto |
+| **Borda e tráfego** | Suricata (IDS/IPS) e WAF (Nginx + ModSecurity com OWASP CRS) protegendo aplicações na DMZ |
+| **Hardening e identidade** | CIS Benchmarks (Linux/Windows), gestão de patches, MFA em acessos críticos e hardening de Active Directory (GPOs, modelo de camadas administrativas, política de senhas, LAPS) |
+| **Endpoint** | Sysmon, EDR e controle de execução (AppLocker/WDAC) |
+| **Criptografia e resiliência** | DNSSEC, HTTPS/TLS, criptografia de disco e backup 3-2-1 com restauração testada |
+ 
+### ☁️ Segurança em nuvem (Azure ou AWS)
+ 
+- **Identidade e acesso:** IAM com privilégio mínimo, MFA e revisão de permissões.
+- **Logs e monitoramento:** ingestão de logs de nuvem (Azure Activity/Entra ID ou CloudTrail) no SIEM, com detecções para login suspeito, criação de chaves e mudanças de permissão.
+- **Postura:** revisão de configurações expostas (storage público, security groups abertos) com checklist baseado em CIS Benchmarks.
 
 
 ---
