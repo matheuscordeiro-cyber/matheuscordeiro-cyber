@@ -40,7 +40,6 @@ Meu portfólio está organizado em **5 repositórios principais**, cobrindo dife
 ### 🛡️ 01. Laboratório de SOC (Detecção e Resposta)
 
 [![Repository](https://img.shields.io/badge/GitHub-homelab--network--defense-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/homelab-network-defense)
-
  
 Ambiente isolado e segmentado para simular ataques e validar a capacidade de detecção.
  
@@ -78,7 +77,7 @@ Ambiente isolado e segmentado para simular ataques e validar a capacidade de det
 - Matriz de cobertura no **ATT&CK Navigator** mostrando o que o laboratório detecta e as lacunas restantes.
 ### 🌐 02. Programação e Automação Defensiva (SOAR & Baixo Nível)
 
-[![Repository](https://img.shields.io/badge/GitHub-network--packettracer--project-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/cybersec-automation-dev)
+[![Repository](https://img.shields.io/badge/GitHub-cybersec--automation--dev-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/cybersec-automation-dev)
 
 - **Enriquecimento de IOCs:** scripts em Python que consultam APIs de reputação (AbuseIPDB para IPs e VirusTotal para hashes SHA-256), reduzindo o tempo de triagem.
 - **Resposta automatizada (SOAR):** playbooks que executam contenção lógica (bloqueio de IPs maliciosos) e geram relatórios estruturados em JSON.
@@ -89,7 +88,7 @@ Ambiente isolado e segmentado para simular ataques e validar a capacidade de det
 
 ### 💻 03. CTF
 
-[![Repository](https://img.shields.io/badge/GitHub-os--hardening--baselines-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/CTF-LAB-Solutions)
+[![Repository](https://img.shields.io/badge/GitHub-CTF--LAB--Solutions-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/CTF-LAB-Solutions)
 
 Cada desafio (Web, Linux, Windows/AD, PrivEsc) é documentado em cinco etapas:
  
@@ -101,7 +100,7 @@ Cada desafio (Web, Linux, Windows/AD, PrivEsc) é documentado em cinco etapas:
 
 ### ⚙️ 04. Governança, Risco e Compliance (GRC)
 
-[![Repository](https://img.shields.io/badge/GitHub-cybersec--tools--dev-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/Compliance-SEC-Corporation)
+[![Repository](https://img.shields.io/badge/GitHub-Compliance--SEC--Corporation-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/Compliance-SEC-Corporation)
 
 - **Gestão de riscos:** inventário de ativos críticos, matriz de riscos (inerente e residual) e planos de tratamento.
 - **Gestão de vulnerabilidades:** varreduras com OpenVAS/Nessus nos ativos do laboratório, priorização por severidade (CVSS) e criticidade do ativo, plano de correção com prazos e reteste para validar a correção.
@@ -111,7 +110,9 @@ Cada desafio (Web, Linux, Windows/AD, PrivEsc) é documentado em cinco etapas:
 
 
 ### 🤖 05. Arquitetura de Defesa em Profundidade (Defense in Depth)
-[![Repository](https://img.shields.io/badge/GitHub-ai--cybersec--lab-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/Defense-in-Depth-Priority)
+
+[![Repository](https://img.shields.io/badge/GitHub-Defense--in--Depth--Priority-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/Defense-in-Depth-Priority)
+
 | Camada | Controles |
 |---|---|
 | **Perímetro e segmentação** | Firewall *default deny*, VLANs isoladas, microsegmentação (bloqueio de movimento lateral leste-oeste) e VPN para acesso remoto |
