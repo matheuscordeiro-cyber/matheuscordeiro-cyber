@@ -56,26 +56,40 @@ Meu portfólio está organizado em **5 repositórios principais**, cobrindo dife
 
 [![Repository](https://img.shields.io/badge/GitHub-network--packettracer--project-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/cybersec-automation-dev)
 
-Análise de Hashes de Arquivos (Malware Triage): Uma função no seu script Python que calcula o hash SHA-256 de arquivos suspeitos em uma pasta e consulta na API do VirusTotal automaticamente.
+Enriquecimento de IOCs (Python & APIs): Scripts automatizados para consultar reputação de IPs suspeitos (AbuseIPDB) e hashes SHA-256 de arquivos maliciosos (VirusTotal).
 
-Parser de Logs: Um script que lê logs brutos (como auth.log do Linux ou logs de acesso web) e extrai estatísticas rápidas (ex: Top 10 IPs que mais tentaram logar ou endpoints mais acessados).
+Resposta Automatizada (SOAR): Integração de scripts para bloqueio lógico de ameaças e geração de relatórios estruturados em JSON.
+
+Parser e Análise de Logs: Ferramentas em Python/Bash para leitura rápida de logs brutos (auth.log, logs web) e extração de anomalias e métricas.
+
+Monitoramento de Baixo Nível (C / Rust): Desenvolvimento de ferramentas para inspeção de processos ativos no sistema operacional, integridade de binários e captura básica de cabeçalhos de rede.
 
 ### 💻 03. Engenharia Reversa de Ataques (CTFs Defensivos)
 
 [![Repository](https://img.shields.io/badge/GitHub-os--hardening--baselines-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/CTF-LAB-Solutions)
 
-Documentação passo a passo de laboratórios de CTF focada em identificar os rastros forenses deixados pela invasão (logs, tráfego) e propor a remediação ou regra de detecção.
+Análise de Exploração: Passo a passo técnico de vulnerabilidades exploradas em laboratórios controlados (Web, Linux, PrivEsc).
+
+Forense e Timeline de Ataque: Identificação dos rastros deixados nos logs e capturas .pcap, montando a linha do tempo exata desde o reconhecimento até a persistência.
+
+Remediação e Hardening: Correção prática das falhas (ajustes de código ou configuração de sistema).
+
+Regras de Detecção: Criação de assinaturas Sigma (para logs) ou YARA (para arquivos) capazes de detectar o mesmo ataque no futuro.
 
 ### ⚙️ 04. Governança, Risco e Compliance (GRC)
 
 [![Repository](https://img.shields.io/badge/GitHub-cybersec--tools--dev-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/Compliance-SEC-Corporation)
 
-Criação de inventário de ativos, matriz de avaliação de riscos (inerentes e residuais) e políticas de segurança baseadas na ISO 27001 e NIST.
+Inventário de Ativos e Matriz de Riscos: Mapeamento de ativos críticos, cálculo de risco inerente e residual, e planos de tratamento.
+
+Políticas e Procedimentos: Redação de Política de Segurança da Informação (PSI), Controle de Acesso e Plano de Resposta a Incidentes.
+
+Mapeamento de Controles e Comunicação: Conexão direta entre os controles técnicos dos laboratórios e os requisitos das normas, além de matriz de escalonamento e comunicação de incidentes.
 
 ### 🤖 05. Arquitetura de Defesa em Profundidade (Defense in Depth)
 [![Repository](https://img.shields.io/badge/GitHub-ai--cybersec--lab-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/Defense-in-Depth-Priority)
 
-Aplicação de múltiplas camadas de proteção em um mesmo ambiente, incluindo VLANs, VPN, Suricata (IDS/IPS), Hardening de sistemas, MFA, DNSSEC, HTTPS, criptografia e Backup 3-2-1.
+Perímetro e Segmentação de Rede: Firewall Default Deny, VLANs isoladas, microsegmentação (bloqueio de tráfego lateral Leste-Oeste) e acesso remoto seguro via VPN.Proteção de Borda e Tráfego: Suricata (IDS/IPS) ativo e WAF (Nginx com ModSecurity / OWASP CRS) protegendo aplicações web na DMZ.Hardening e Identidade: Aplicação de CIS Benchmarks em Linux/Windows, gestão rigorosa de patches e MFA (Autenticação Multifator) nos acessos críticos.Criptografia e Resiliência: Proteção de protocolos com DNSSEC e HTTPS/TLS, criptografia de disco e rotina testada de Backup 3-2-1.
 
 
 ---
