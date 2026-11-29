@@ -33,29 +33,11 @@ Acredito que segurança vai além das ferramentas: envolve pessoas, processos, t
 - 🧪 Prática: laboratórios controlados, simulações e documentação técnica
 - 📚 Atualmente: desenvolvendo um portfólio prático de Cibersegurança com 8 projetos principais.
 
----
-
-## 🎯 Áreas de estudo
-
-| Área | Competências em desenvolvimento |
-|---|---|
-| **SOC / Blue Team** | Triagem de alertas, monitoramento e resposta a incidentes |
-| **Network Security** | TCP/IP, DNS, DHCP, VLANs, VPN, firewall e segmentação |
-| **SIEM & Logs** | Coleta, consulta e correlação de eventos |
-| **Endpoint Security** | Windows Event Logs, Sysmon e hardening |
-| **Linux Security** | Terminal, permissões, serviços e logs |
-| **Threat Intelligence** | IOCs, TTPs e pesquisa de ameaças |
-| **DFIR** | Investigação, coleta de evidências e análise forense |
-| **GRC** | Gestão de riscos, compliance e políticas de segurança |
-| **Security Awareness** | Phishing, engenharia social e conscientização |
-
----
-
 ## 🗂️ Portfólio de Cibersegurança
 
-Meu portfólio está organizado em **8 repositórios principais**, cobrindo diferentes domínios da segurança da informação e conectando Pessoas, Processos e Tecnologia.
+Meu portfólio está organizado em **5 repositórios principais**, cobrindo diferentes domínios da segurança da informação.
 
-### 🛡️ 01. Infraestrutura, Redes, Defesa e SOC
+### 🛡️ 01. Laboratório de SOC (Detecção e Resposta)
 
 [![Repository](https://img.shields.io/badge/GitHub-homelab--network--defense-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/homelab-network-defense)
 
@@ -70,85 +52,31 @@ Meu portfólio está organizado em **8 repositórios principais**, cobrindo dife
 - Sigma: desenvolvimento de regras de detecção.
 - Purple Team: integração entre técnicas ofensivas e defensivas.
 
-### 🌐 02. Projeto de Redes — Cisco Packet Tracer
+### 🌐 02. Programação e Automação Defensiva (SOAR & Baixo Nível)
 
-[![Repository](https://img.shields.io/badge/GitHub-network--packettracer--project-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/network-packettracer-project)
+[![Repository](https://img.shields.io/badge/GitHub-network--packettracer--project-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/cybersec-automation-dev)
 
-- Arquitetura de redes corporativas.
-- VLANs e Trunking.
-- Roteamento e ACLs.
-- Port Security.
-- DHCP, DNS e Syslog.
-- Segmentação e segurança de infraestrutura.
+Análise de Hashes de Arquivos (Malware Triage): Uma função no seu script Python que calcula o hash SHA-256 de arquivos suspeitos em uma pasta e consulta na API do VirusTotal automaticamente.
 
-### 💻 03. Hardening de Sistemas Operacionais
+Parser de Logs: Um script que lê logs brutos (como auth.log do Linux ou logs de acesso web) e extrai estatísticas rápidas (ex: Top 10 IPs que mais tentaram logar ou endpoints mais acessados).
 
-[![Repository](https://img.shields.io/badge/GitHub-os--hardening--baselines-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/os-hardening-baselines)
+### 💻 03. Engenharia Reversa de Ataques (CTFs Defensivos)
 
-- Linux, Windows e macOS.
-- CIS Benchmarks.
-- Scripts de auditoria com Bash e PowerShell.
-- Hardening e redução da superfície de ataque.
-- Checklists e baselines de segurança.
+[![Repository](https://img.shields.io/badge/GitHub-os--hardening--baselines-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/CTF-LAB-Solutions)
 
-### ⚙️ 04. Desenvolvimento de Ferramentas de Cibersegurança
+Documentação passo a passo de laboratórios de CTF focada em identificar os rastros forenses deixados pela invasão (logs, tráfego) e propor a remediação ou regra de detecção.
 
-[![Repository](https://img.shields.io/badge/GitHub-cybersec--tools--dev-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/cybersec-tools-dev)
+### ⚙️ 04. Governança, Risco e Compliance (GRC)
 
-- Python, Go, Bash e PowerShell.
-- Fundamentos de C/C++.
-- Automação de tarefas defensivas.
-- Analisadores de logs.
-- CyberChef: decodificação, hashes e análise de dados.
-- Desenvolvimento de ferramentas para SecDev.
+[![Repository](https://img.shields.io/badge/GitHub-cybersec--tools--dev-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/Compliance-SEC-Corporation)
 
-### 🤖 05. Inteligência Artificial Aplicada à Cibersegurança
+Criação de inventário de ativos, matriz de avaliação de riscos (inerentes e residuais) e políticas de segurança baseadas na ISO 27001 e NIST.
 
-[![Repository](https://img.shields.io/badge/GitHub-ai--cybersec--lab-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/ai-cybersec-lab)
+### 🤖 05. Arquitetura de Defesa em Profundidade (Defense in Depth)
+[![Repository](https://img.shields.io/badge/GitHub-ai--cybersec--lab-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/Defense-in-Depth-Priority)
 
-- Machine Learning aplicado à segurança.
-- Python para análise de dados.
-- Isolation Forest e K-Means.
-- Detecção experimental de anomalias.
-- Análise comportamental de tráfego e logs.
-- Automação de triagem de eventos.
+Aplicação de múltiplas camadas de proteção em um mesmo ambiente, incluindo VLANs, VPN, Suricata (IDS/IPS), Hardening de sistemas, MFA, DNSSEC, HTTPS, criptografia e Backup 3-2-1.
 
-### 🎯 06. CTFs e Prática Ofensiva
-
-[![Repository](https://img.shields.io/badge/GitHub-ctf--writeups-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/ctf-writeups)
-
-- Hack The Box.
-- TryHackMe.
-- VulnHub.
-- picoCTF.
-- Reconhecimento e exploração em laboratórios.
-- Escalonamento de privilégios.
-- Análise técnica e remediação defensiva.
-
-### 📋 07. Governança, Risco e Compliance (GRC)
-
-[![Repository](https://img.shields.io/badge/GitHub-grc--policies--reporting-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/grc-policies-reporting)
-
-- ISO/IEC 27001.
-- NIST Cybersecurity Framework.
-- CIS Controls.
-- LGPD.
-- Inventário de ativos.
-- Matrizes de riscos inerentes e residuais.
-- Relatórios técnicos e executivos.
-- Políticas e procedimentos de segurança.
-
-### 👥 08. Security Awareness e Fator Humano
-
-[![Repository](https://img.shields.io/badge/GitHub-security--awareness--training-181717?style=for-the-badge&logo=github)](https://github.com/matheuscordeiro-cyber/security-awareness-training)
-
-- Conscientização contra phishing.
-- Engenharia social.
-- Autenticação multifator (MFA).
-- Proteção de dados e LGPD.
-- Campanhas educacionais simuladas.
-- Playbooks de ação rápida.
-- Métricas e indicadores de conscientização.
 
 ---
 
@@ -220,38 +148,13 @@ Meu portfólio está organizado em **8 repositórios principais**, cobrindo dife
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
----
-
-## 🎓 Formação e aprendizado
-
-- **Técnico em Cibersegurança — Senac DF** *(em andamento)*
-- **Ethical Hacker - Cisco**
--
-- Estudos contínuos em Blue Team, SOC, redes e segurança de sistemas.
-
----
-
 ## 📌 Metodologia dos projetos
 
 ## <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=1700&pause=700&color=00FF41&center=true&vCenter=true&width=750&height=100&lines=%24+sudo+./start-lab.sh;%5B%2B%5D+Scanning+Repositories...;%5B%2B%5D+Analyzing+Security+Labs...;%5B%2B%5D+Testing+Detection+Rules...;%5BOK%5D+Cyber+Operations+In+Progress" />
 </p>
 
-
-Cada repositório seguirá uma estrutura de documentação profissional:
-
-1. Objetivo e cenário.
-2. Arquitetura e topologia.
-3. Pré-requisitos e ferramentas.
-4. Instalação e configuração.
-5. Testes e validação.
-6. Evidências e resultados.
-7. Análise de riscos e melhorias.
-8. Conclusão e referências.
-
 Todas as atividades ofensivas serão realizadas exclusivamente em ambientes próprios, plataformas de treinamento ou sistemas com autorização explícita.
-
----
 
 ## 📈 Estatísticas do GitHub
 
