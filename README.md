@@ -72,7 +72,6 @@ Resolução e documentação de desafios práticos.
 - Linux, Windows e Active Directory.
 - Privilege Escalation.
 - Análise forense e investigação.
-- MITRE ATT&CK, Sigma e YARA.
 - Correção de vulnerabilidades e hardening.
 
 ### ⚙️ 04. Governança, Risco e Compliance
@@ -95,7 +94,6 @@ Arquitetura de segurança baseada em múltiplas camadas de proteção.
 - Firewall, VLANs e microsegmentação.
 - IDS/IPS e WAF.
 - Hardening Linux e Windows.
-- Active Directory e MFA.
 - EDR e proteção de endpoints.
 - Criptografia e backup 3-2-1.
 - Segurança em nuvem (AWS/Azure).
